@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "title": {
+    "en": "ContextBridge",
+    "zh": "ContextBridge 网页标注"
+  },
+  "metadata": {
+    "categories": {
+      "browser": {
+        "title": {
+          "en": "Browser",
+          "zh": "浏览器"
+        }
+      }
+    },
+    "labels": {
+      "annotation": {
+        "title": {
+          "en": "Web annotation",
+          "zh": "网页标注"
+        }
+      },
+      "desktop": {
+        "title": {
+          "en": "Desktop",
+          "zh": "桌面版"
+        }
+      },
+      "ui-feedback": {
+        "title": {
+          "en": "UI feedback",
+          "zh": "界面反馈"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-contextbridge",
+      "title": {
+        "en": "ContextBridge web annotations",
+        "zh": "ContextBridge 网页标注"
+      },
+      "description": {
+        "en": "Annotate elements in the built-in browser and add each note and its page context as a card in the current DeepSeek Harness draft.",
+        "zh": "在 DSH 内置浏览器中连续标注网页元素，把备注和元素上下文作为卡片加入当前会话草稿。"
+      },
+      "icon": "https://raw.githubusercontent.com/lefinite/dsh-contextbridge/3c25cf7a9e6274dbd8ea36cf489ef307343ae75b/icons/icon128.png",
+      "author": "lefinite",
+      "homepage": "https://github.com/lefinite/dsh-contextbridge#readme",
+      "repository": {
+        "url": "https://github.com/lefinite/dsh-contextbridge"
+      },
+      "metadata": {
+        "category": "browser",
+        "labels": [
+          "annotation",
+          "desktop",
+          "ui-feedback"
+        ],
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "deepseek-harness-plugin",
+          "cordis",
+          "web-annotation",
+          "browser",
+          "ui-feedback"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1796118253,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lefinite/dsh-contextbridge.git",
+            "commit": "3c25cf7a9e6274dbd8ea36cf489ef307343ae75b"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
