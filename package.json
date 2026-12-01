@@ -1,0 +1,60 @@
+{
+  "name": "dsh-contextbridge",
+  "version": "0.3.2",
+  "description": "在 DSH 内置浏览器中连续标注网页元素，把备注和元素上下文作为卡片加入当前会话草稿。",
+  "type": "module",
+  "exports": {
+    ".": "./host/index.js",
+    "./client": "./dist/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host/index.js",
+    "dist/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/desktop*.md",
+    "icons/icon128.png"
+  ],
+  "scripts": {
+    "build": "node tools/build-dsh.mjs",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "license": "MIT",
+  "icon": "./icons/icon128.png",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "cordis",
+    "web-annotation",
+    "browser",
+    "ui-feedback"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lefinite/dsh-contextbridge.git"
+  },
+  "homepage": "https://github.com/lefinite/dsh-contextbridge#readme",
+  "bugs": {
+    "url": "https://github.com/lefinite/dsh-contextbridge/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ContextBridge 网页标注",
+    "description": "在 DSH 内置浏览器中连续标注网页元素，把备注和元素上下文作为卡片加入当前会话草稿。",
+    "detail": "docs/desktop.zh.md"
+  }
+}

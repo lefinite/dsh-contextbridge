@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ContextBridge web annotations",
+    "description": "Annotate elements in the built-in browser and add each note and its page context as a card in the current DeepSeek Harness draft.",
+    "detail": "docs/desktop.md"
+  }
+}
