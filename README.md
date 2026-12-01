@@ -9,7 +9,7 @@
 完全退出 DeepSeek Harness 桌面版，从终端安装，再打开桌面版。
 
 ```sh
-dsh plugin --profile desktop add github:lefinite/dsh-contextbridge#v0.3.2
+dsh plugin --profile desktop add github:lefinite/dsh-contextbridge#v0.3.3
 ```
 
 macOS 如尚未安装 `dsh` 命令，可以用 `"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh"` 代替。
@@ -24,6 +24,14 @@ macOS 如尚未安装 `dsh` 命令，可以用 `"/Applications/DeepSeek Harness.
 **Esc** 关闭标注框，再按一次退出标注模式。**Shift + Enter** 在标注框中换行。要改键，在「设置 → 通用 → 快捷键」搜索「切换网页标注」。
 
 已在 DeepSeek Harness 0.2.2-rc.5 桌面版测试。选择范围是内置浏览器网页的主文档。
+
+## DSH 发现页
+
+在「插件」中启用「自定义插件索引」，打开「发现 → 添加索引源」，填入以下地址。
+
+```text
+https://raw.githubusercontent.com/lefinite/dsh-contextbridge/main/market/index.json
+```
 
 ## English
 

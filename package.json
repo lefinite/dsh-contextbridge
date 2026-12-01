@@ -1,6 +1,6 @@
 {
   "name": "dsh-contextbridge",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "在 DSH 内置浏览器中连续标注网页元素，把备注和元素上下文作为卡片加入当前会话草稿。",
   "type": "module",
   "exports": {
@@ -18,8 +18,7 @@
     "icons/icon128.png"
   ],
   "scripts": {
-    "build": "node tools/build-dsh.mjs",
-    "prepack": "npm run build"
+    "build": "node tools/build-dsh.mjs"
   },
   "engines": {
     "dsh": ">=0.2.2-rc.5 <0.3.0"
